@@ -43,3 +43,5 @@
     - [18차시 정답과 풀이](pages/ch18-answer.md)
   - [19차시. 시뮬레이션](pages/ch19.md)
     - [19차시 정답과 풀이](pages/ch19-answer.md)
+  - [20차시. 재귀 함수](pages/ch20.md)
+    - [20차시 정답과 풀이](pages/ch20-answer.md)
