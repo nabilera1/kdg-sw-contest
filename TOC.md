@@ -6,3 +6,5 @@
     - [01차시 정답과 풀이](pages/ch01-answer.md)
   - [02차시. 나누고 묶는 계산](pages/ch02.md)
     - [02차시 정답과 풀이](pages/ch02-answer.md)
+  - [03차시. 조건으로 판단하기](pages/ch03.md)
+    - [03차시 정답과 풀이](pages/ch03-answer.md)
