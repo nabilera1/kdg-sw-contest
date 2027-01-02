@@ -71,3 +71,5 @@
 - [6부. 실전 문제 해결](pages/part6.md)
   - [32차시. 문제 유형 알아보기](pages/ch32.md)
     - [32차시 정답과 풀이](pages/ch32-answer.md)
+  - [33차시. 규칙과 상태 퍼즐](pages/ch33.md)
+    - [33차시 정답과 풀이](pages/ch33-answer.md)
