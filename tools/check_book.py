@@ -6,6 +6,7 @@
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,7 +14,7 @@ BLOB = "https://github.com/nabilera1/kdg-sw-contest/blob/main/"
 TREE = "https://github.com/nabilera1/kdg-sw-contest/tree/main/"
 LEVELS = {"하": "easy", "중": "medium", "상": "hard"}
 bad = []
-runs = 0
+jobs = []
 
 
 def check(ok, message):
@@ -22,15 +23,22 @@ def check(ok, message):
 
 
 def run(code, folder, name, label):
-    global runs
+    """실행할 일을 모아 두고, 마지막에 한꺼번에 실행한다."""
     cases = sorted((folder / "tests").glob(f"{name}-*.in"))
     check(cases, f"{label}: 테스트케이스 없음")
-    for case in cases:
-        runs += 1
+    jobs.extend((code, case, label) for case in cases)
+
+
+def execute(job):
+    code, case, label = job
+    want = case.with_suffix(".out").read_text(encoding="utf-8").rstrip()
+    try:
         p = subprocess.run([sys.executable, "-I", "-X", "utf8", "-c", code], timeout=10, encoding="utf-8",
                            input=case.read_text(encoding="utf-8"), capture_output=True)
-        want = case.with_suffix(".out").read_text(encoding="utf-8").rstrip()
-        check(p.returncode == 0 and p.stdout.rstrip() == want, f"{label} {case.name}: {p.stdout[:80]!r} {p.stderr[-200:]}")
+    except subprocess.TimeoutExpired:
+        return f"{label} {case.name}: 시간 초과"
+    if p.returncode or p.stdout.rstrip() != want:
+        return f"{label} {case.name}: {p.stdout[:80]!r} {p.stderr[-200:]}"
 
 
 def code_blocks(md):
@@ -86,6 +94,8 @@ def check_pages():
 
 check_code()
 check_pages()
+with ThreadPoolExecutor() as pool:
+    bad.extend(filter(None, pool.map(execute, jobs)))
 print(*bad, sep="\n")
-print(f"실행 {runs}건, 문제 {len(bad)}건")
+print(f"실행 {len(jobs)}건, 문제 {len(bad)}건")
 sys.exit(bool(bad))

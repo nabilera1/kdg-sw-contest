@@ -10,3 +10,5 @@
     - [03차시 정답과 풀이](pages/ch03-answer.md)
   - [04차시. 반복하며 쌓기](pages/ch04.md)
     - [04차시 정답과 풀이](pages/ch04-answer.md)
+  - [05차시. 문자열 다루기](pages/ch05.md)
+    - [05차시 정답과 풀이](pages/ch05-answer.md)
