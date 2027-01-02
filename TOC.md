@@ -1,3 +1,6 @@
 # 목차
 
-* [시작하기](pages/getting-started.md)
+- [00. 이 책을 읽는 방법](pages/intro.md)
+- [1부. 문제 해결의 기초](pages/part1.md)
+  - [01차시. 문제를 푸는 다섯 단계](pages/ch01.md)
+    - [01차시 정답과 풀이](pages/ch01-answer.md)
