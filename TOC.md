@@ -57,3 +57,6 @@
     - [25차시 정답과 풀이](pages/ch25-answer.md)
   - [26차시. 수와 논리](pages/ch26.md)
     - [26차시 정답과 풀이](pages/ch26-answer.md)
+- [5부. 그래프로 연결하기](pages/part5.md)
+  - [27차시. 그래프 표현하기](pages/ch27.md)
+    - [27차시 정답과 풀이](pages/ch27-answer.md)
