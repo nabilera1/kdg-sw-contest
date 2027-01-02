@@ -32,3 +32,5 @@
     - [13차시 정답과 풀이](pages/ch13-answer.md)
   - [14차시. 정렬의 원리](pages/ch14.md)
     - [14차시 정답과 풀이](pages/ch14-answer.md)
+  - [15차시. 기준을 정해 정렬하기](pages/ch15.md)
+    - [15차시 정답과 풀이](pages/ch15-answer.md)
