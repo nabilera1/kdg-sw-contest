@@ -62,3 +62,5 @@
     - [27차시 정답과 풀이](pages/ch27-answer.md)
   - [28차시. 깊이 우선과 너비 우선 탐색](pages/ch28.md)
     - [28차시 정답과 풀이](pages/ch28-answer.md)
+  - [29차시. 가장 짧은 길 찾기](pages/ch29.md)
+    - [29차시 정답과 풀이](pages/ch29-answer.md)
