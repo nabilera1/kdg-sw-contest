@@ -36,3 +36,5 @@
     - [15차시 정답과 풀이](pages/ch15-answer.md)
   - [16차시. 이분 탐색](pages/ch16.md)
     - [16차시 정답과 풀이](pages/ch16-answer.md)
+  - [17차시. 누적 합과 투 포인터](pages/ch17.md)
+    - [17차시 정답과 풀이](pages/ch17-answer.md)
