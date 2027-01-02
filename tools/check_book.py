@@ -53,11 +53,15 @@ def check_code():
         for name, code in sources.items():
             run(code, folder, name, f"{folder.name}/{name}.py")
             check(any(code in code_blocks(t) for t in text), f"{folder.name}/{name}.py: 본문의 코드와 다름")
-        for level, body in re.findall(r"^## 실습 (.) 풀이\.(.*?)(?=^## |\Z)", text[1], re.S | re.M):
+        # 모의 대회 차시는 "실습 하" 대신 "문제 1"을 쓰고, 코드 이름은 p1.py이다.
+        parts = re.findall(r"^## (실습|문제) (.) 풀이\.(.*?)(?=^## |\Z)", text[1], re.S | re.M)
+        check(len(parts) >= 3, f"{folder.name}: 풀이가 있는 문제가 3개보다 적음")
+        for kind, level, body in parts:
             codes = code_blocks(body)
-            check(len(codes) >= 4, f"{folder.name} 실습 {level}: 풀이가 4개보다 적음")
+            label = f"{folder.name} {kind} {level}"
+            check(len(codes) >= 4, f"{label}: 풀이가 4개보다 적음")
             for i, code in enumerate(codes, 1):
-                run(code, folder, LEVELS[level], f"{folder.name} 실습 {level} 풀이 {i}")
+                run(code, folder, LEVELS.get(level, f"p{level}"), f"{label} 풀이 {i}")
 
 
 def check_pages():

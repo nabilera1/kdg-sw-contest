@@ -73,3 +73,5 @@
     - [32차시 정답과 풀이](pages/ch32-answer.md)
   - [33차시. 규칙과 상태 퍼즐](pages/ch33.md)
     - [33차시 정답과 풀이](pages/ch33-answer.md)
+  - [34차시. 모의 대회 1회](pages/ch34.md)
+    - [34차시 정답과 풀이](pages/ch34-answer.md)
