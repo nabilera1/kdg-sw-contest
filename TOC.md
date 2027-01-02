@@ -8,3 +8,5 @@
     - [02차시 정답과 풀이](pages/ch02-answer.md)
   - [03차시. 조건으로 판단하기](pages/ch03.md)
     - [03차시 정답과 풀이](pages/ch03-answer.md)
+  - [04차시. 반복하며 쌓기](pages/ch04.md)
+    - [04차시 정답과 풀이](pages/ch04-answer.md)
