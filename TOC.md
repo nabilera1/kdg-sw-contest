@@ -19,3 +19,5 @@
     - [07차시 정답과 풀이](pages/ch07-answer.md)
   - [08차시. 2차원 리스트와 격자](pages/ch08.md)
     - [08차시 정답과 풀이](pages/ch08-answer.md)
+  - [09차시. 집합과 딕셔너리](pages/ch09.md)
+    - [09차시 정답과 풀이](pages/ch09-answer.md)
