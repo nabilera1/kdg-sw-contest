@@ -51,3 +51,5 @@
     - [22차시 정답과 풀이](pages/ch22-answer.md)
   - [23차시. 분할 정복](pages/ch23.md)
     - [23차시 정답과 풀이](pages/ch23-answer.md)
+  - [24차시. 동적 계획법 1](pages/ch24.md)
+    - [24차시 정답과 풀이](pages/ch24-answer.md)
