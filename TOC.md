@@ -77,3 +77,5 @@
     - [34차시 정답과 풀이](pages/ch34-answer.md)
   - [35차시. 모의 대회 2회](pages/ch35.md)
     - [35차시 정답과 풀이](pages/ch35-answer.md)
+  - [36차시. 풀이 발표와 오답 분석](pages/ch36.md)
+    - [36차시 정답과 풀이](pages/ch36-answer.md)
