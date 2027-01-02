@@ -12,3 +12,5 @@
     - [04차시 정답과 풀이](pages/ch04-answer.md)
   - [05차시. 문자열 다루기](pages/ch05.md)
     - [05차시 정답과 풀이](pages/ch05-answer.md)
+  - [06차시. 함수로 나누고 오류 잡기](pages/ch06.md)
+    - [06차시 정답과 풀이](pages/ch06-answer.md)
