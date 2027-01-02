@@ -47,3 +47,5 @@
     - [20차시 정답과 풀이](pages/ch20-answer.md)
   - [21차시. 백트래킹](pages/ch21.md)
     - [21차시 정답과 풀이](pages/ch21-answer.md)
+  - [22차시. 그리디](pages/ch22.md)
+    - [22차시 정답과 풀이](pages/ch22-answer.md)
