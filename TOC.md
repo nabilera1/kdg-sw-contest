@@ -25,3 +25,5 @@
     - [10차시 정답과 풀이](pages/ch10-answer.md)
   - [11차시. 큐와 덱](pages/ch11.md)
     - [11차시 정답과 풀이](pages/ch11-answer.md)
+  - [12차시. 힙과 우선순위 큐](pages/ch12.md)
+    - [12차시 정답과 풀이](pages/ch12-answer.md)
