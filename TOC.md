@@ -23,3 +23,5 @@
     - [09차시 정답과 풀이](pages/ch09-answer.md)
   - [10차시. 스택](pages/ch10.md)
     - [10차시 정답과 풀이](pages/ch10-answer.md)
+  - [11차시. 큐와 덱](pages/ch11.md)
+    - [11차시 정답과 풀이](pages/ch11-answer.md)
