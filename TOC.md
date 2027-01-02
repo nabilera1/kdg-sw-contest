@@ -21,3 +21,5 @@
     - [08차시 정답과 풀이](pages/ch08-answer.md)
   - [09차시. 집합과 딕셔너리](pages/ch09.md)
     - [09차시 정답과 풀이](pages/ch09-answer.md)
+  - [10차시. 스택](pages/ch10.md)
+    - [10차시 정답과 풀이](pages/ch10-answer.md)
