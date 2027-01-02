@@ -14,3 +14,6 @@
     - [05차시 정답과 풀이](pages/ch05-answer.md)
   - [06차시. 함수로 나누고 오류 잡기](pages/ch06.md)
     - [06차시 정답과 풀이](pages/ch06-answer.md)
+- [2부. 자료를 담는 그릇](pages/part2.md)
+  - [07차시. 리스트와 컴프리헨션](pages/ch07.md)
+    - [07차시 정답과 풀이](pages/ch07-answer.md)
