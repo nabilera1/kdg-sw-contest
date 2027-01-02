@@ -4,3 +4,5 @@
 - [1부. 문제 해결의 기초](pages/part1.md)
   - [01차시. 문제를 푸는 다섯 단계](pages/ch01.md)
     - [01차시 정답과 풀이](pages/ch01-answer.md)
+  - [02차시. 나누고 묶는 계산](pages/ch02.md)
+    - [02차시 정답과 풀이](pages/ch02-answer.md)
