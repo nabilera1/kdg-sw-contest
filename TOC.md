@@ -68,3 +68,6 @@
     - [30차시 정답과 풀이](pages/ch30-answer.md)
   - [31차시. 비용이 다른 길 찾기](pages/ch31.md)
     - [31차시 정답과 풀이](pages/ch31-answer.md)
+- [6부. 실전 문제 해결](pages/part6.md)
+  - [32차시. 문제 유형 알아보기](pages/ch32.md)
+    - [32차시 정답과 풀이](pages/ch32-answer.md)
