@@ -30,3 +30,5 @@
 - [3부. 빠른 코드의 원리](pages/part3.md)
   - [13차시. 시간복잡도 읽기](pages/ch13.md)
     - [13차시 정답과 풀이](pages/ch13-answer.md)
+  - [14차시. 정렬의 원리](pages/ch14.md)
+    - [14차시 정답과 풀이](pages/ch14-answer.md)
