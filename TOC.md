@@ -34,3 +34,5 @@
     - [14차시 정답과 풀이](pages/ch14-answer.md)
   - [15차시. 기준을 정해 정렬하기](pages/ch15.md)
     - [15차시 정답과 풀이](pages/ch15-answer.md)
+  - [16차시. 이분 탐색](pages/ch16.md)
+    - [16차시 정답과 풀이](pages/ch16-answer.md)
