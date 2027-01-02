@@ -60,3 +60,5 @@
 - [5부. 그래프로 연결하기](pages/part5.md)
   - [27차시. 그래프 표현하기](pages/ch27.md)
     - [27차시 정답과 풀이](pages/ch27-answer.md)
+  - [28차시. 깊이 우선과 너비 우선 탐색](pages/ch28.md)
+    - [28차시 정답과 풀이](pages/ch28-answer.md)
