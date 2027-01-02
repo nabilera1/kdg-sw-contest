@@ -49,3 +49,5 @@
     - [21차시 정답과 풀이](pages/ch21-answer.md)
   - [22차시. 그리디](pages/ch22.md)
     - [22차시 정답과 풀이](pages/ch22-answer.md)
+  - [23차시. 분할 정복](pages/ch23.md)
+    - [23차시 정답과 풀이](pages/ch23-answer.md)
