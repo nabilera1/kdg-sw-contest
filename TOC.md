@@ -64,3 +64,5 @@
     - [28차시 정답과 풀이](pages/ch28-answer.md)
   - [29차시. 가장 짧은 길 찾기](pages/ch29.md)
     - [29차시 정답과 풀이](pages/ch29-answer.md)
+  - [30차시. 순서가 있는 일 정하기](pages/ch30.md)
+    - [30차시 정답과 풀이](pages/ch30-answer.md)
