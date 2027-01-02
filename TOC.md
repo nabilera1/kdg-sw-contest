@@ -38,3 +38,6 @@
     - [16차시 정답과 풀이](pages/ch16-answer.md)
   - [17차시. 누적 합과 투 포인터](pages/ch17.md)
     - [17차시 정답과 풀이](pages/ch17-answer.md)
+- [4부. 핵심 알고리즘](pages/part4.md)
+  - [18차시. 완전 탐색](pages/ch18.md)
+    - [18차시 정답과 풀이](pages/ch18-answer.md)
