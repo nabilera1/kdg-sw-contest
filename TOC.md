@@ -55,3 +55,5 @@
     - [24차시 정답과 풀이](pages/ch24-answer.md)
   - [25차시. 동적 계획법 2](pages/ch25.md)
     - [25차시 정답과 풀이](pages/ch25-answer.md)
+  - [26차시. 수와 논리](pages/ch26.md)
+    - [26차시 정답과 풀이](pages/ch26-answer.md)
