@@ -17,3 +17,5 @@
 - [2부. 자료를 담는 그릇](pages/part2.md)
   - [07차시. 리스트와 컴프리헨션](pages/ch07.md)
     - [07차시 정답과 풀이](pages/ch07-answer.md)
+  - [08차시. 2차원 리스트와 격자](pages/ch08.md)
+    - [08차시 정답과 풀이](pages/ch08-answer.md)
