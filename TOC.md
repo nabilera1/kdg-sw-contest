@@ -41,3 +41,5 @@
 - [4부. 핵심 알고리즘](pages/part4.md)
   - [18차시. 완전 탐색](pages/ch18.md)
     - [18차시 정답과 풀이](pages/ch18-answer.md)
+  - [19차시. 시뮬레이션](pages/ch19.md)
+    - [19차시 정답과 풀이](pages/ch19-answer.md)
