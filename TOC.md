@@ -27,3 +27,6 @@
     - [11차시 정답과 풀이](pages/ch11-answer.md)
   - [12차시. 힙과 우선순위 큐](pages/ch12.md)
     - [12차시 정답과 풀이](pages/ch12-answer.md)
+- [3부. 빠른 코드의 원리](pages/part3.md)
+  - [13차시. 시간복잡도 읽기](pages/ch13.md)
+    - [13차시 정답과 풀이](pages/ch13-answer.md)
